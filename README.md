@@ -4,11 +4,11 @@ Pipeline data gempa bumi: API USGS → PySpark di Google Colab → Supabase → 
 
 ## Pembagian Tugas
 
-| Anggota | Peran | File | Branch |
-|---|---|---|---|
-| **Rifki** | Ingestion & Time-Window, koordinasi QA dan laporan | `notebooks/ingestion.ipynb` | `main` |
-| **Daffa** | Spark & Warehouse | `sql/schema.sql`, `notebooks/transform_load.ipynb` | `daffa` |
-| **Vicky** | Dashboard & Deployment | `app.py`, `requirements.txt`, `.streamlit/config.toml` | `vicky` |
+| Anggota | Peran | File |
+|---|---|---|
+| **Rifki** | Ingestion & Time-Window, koordinasi QA dan laporan | `notebooks/ingestion.ipynb` |
+| **Daffa** | Spark & Warehouse | `database/schema.sql`, `notebooks/transform_load.ipynb` |
+| **Vicky** | Dashboard & Deployment | `app.py`, `requirements.txt`, `.streamlit/config.toml` |
 
 ### Rifki: Ingestion & Time-Window
 
